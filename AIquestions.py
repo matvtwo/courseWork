@@ -65,7 +65,7 @@ def parse_ai(text: str):
 
 def run_test():
     score = 0
-    total = 5  # для курсовой ставь 50
+    total = 5  
     asked_questions = []
 
     print("go\n")
